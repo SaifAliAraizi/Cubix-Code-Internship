@@ -1,0 +1,30 @@
+                                                                                                                                                                                                                                           
+┌──(kali㉿kali)-[~/Desktop/Cubix Code Internship/Phase 1 Reconaissance]
+└─$ dirb http://localhost:3000/ /usr/share/wordlists/dirb/common.txt
+
+-----------------
+DIRB v2.22    
+By The Dark Raver
+-----------------
+
+START_TIME: Mon Sep 15 03:22:02 2025
+URL_BASE: http://localhost:3000/
+WORDLIST_FILES: /usr/share/wordlists/dirb/common.txt
+
+-----------------
+
+GENERATED WORDS: 4612                                                          
+
+---- Scanning URL: http://localhost:3000/ ----
++ http://localhost:3000/assets (CODE:301|SIZE:156)                                                                                                                                                                                        
++ http://localhost:3000/ftp (CODE:200|SIZE:11317)                                                                                                                                                                                         
++ http://localhost:3000/profile (CODE:500|SIZE:1043)                                                                                                                                                                                      
++ http://localhost:3000/promotion (CODE:200|SIZE:6586)                                                                                                                                                                                    
++ http://localhost:3000/redirect (CODE:500|SIZE:3119)                                                                                                                                                                                     
++ http://localhost:3000/robots.txt (CODE:200|SIZE:28)                                                                                                                                                                                     
++ http://localhost:3000/video (CODE:200|SIZE:10075518)                                                                                                                                                                                    
++ http://localhost:3000/Video (CODE:200|SIZE:10075518)                                                                                                                                                                                    
+                                                                                                                                                                                                                                          
+-----------------
+END_TIME: Mon Sep 15 03:23:15 2025
+DOWNLOADED: 4612 - FOUND: 8
